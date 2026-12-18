@@ -2,7 +2,7 @@
 作者: 临渊
 日期: 2025/6/8
 name: 尚香书苑
-入口: 网站 (https://sxsy19.com/)
+入口: 网站 (https://sxsy33.com/)
 功能: 登录、签到
 变量: sxsy='邮箱&密码' 或者 'cookie'
         自动检测，多个账号用换行分割
@@ -568,7 +568,7 @@ class AutoTask:
                 except Exception as e:
                     logging.error(f"[Cookie文件]删除失效cookie文件失败: {str(e)}")
 
-            host = self.get_host()
+            host = "https://sxsy33.com/"
             for index, (email, password, cookie) in enumerate(self.check_env(), 1):
                 logging.info("")
                 logging.info(f"------【账号{index}】开始执行任务------")
