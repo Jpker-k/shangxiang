@@ -568,7 +568,7 @@ class AutoTask:
                 except Exception as e:
                     logging.error(f"[Cookie文件]删除失效cookie文件失败: {str(e)}")
 
-            host = "https://sxsy33.com/"
+            host = "sxsy33.com"
             for index, (email, password, cookie) in enumerate(self.check_env(), 1):
                 logging.info("")
                 logging.info(f"------【账号{index}】开始执行任务------")
